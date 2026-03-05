@@ -66,6 +66,10 @@ Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and 
 
 ## Can I connect a custom domain to my Lovable project?
 
+
+![original-5c785ca55d226d6d63b58d6f03b89c05](https://github.com/user-attachments/assets/756f30fd-f7a6-4085-a511-2f7aab735569)
+
+
 Yes, you can!
 
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
